@@ -12,3 +12,6 @@ paper/**/*.log
 paper/**/*.bbl
 paper/**/*.blg
 paper/**/*.out
+
+# Build notes, kept local
+/drone_autonomy.md
