@@ -24,8 +24,11 @@ drone_autonomy/              Python package
   benchmark.py               adaptation curves on fixed test / OOD tasks, full-stack navigation scoring
   demo.py                    records full-stack flights for the website
   figures.py                 README / paper / website figures and the results summary
+  realflight.py              the simulator's physics against 15 real flights; predictions registered first
+  realflight_after.py        why the unfitted simulator missed, found afterwards
   cli.py                     `drone-autonomy` command
 tests/test_core.py           fast checks of physics, perception, mapping, planning and learners
+tests/test_realflight.py     checks of the real-flight comparison, on made-up flights
 website/index.html           project site with the flight replay viewer
 website/data/demo.json       recorded flights it replays
 website/data/results.json    benchmark summary the results section reads

@@ -19,3 +19,5 @@ A quadrotor that maps unknown rooms with a depth camera, plans with A*, and adap
 | [Paper (PDF)](paper/Where%20Does%20Meta-Learning%20Help%20a%20Quadrotor.pdf) | IEEE conference-format write-up of the study |
 
 Findings, in simulation: a learned residual roughly halves the error of tuned L1 adaptation; meta-learning pays off when it adapts the classical controller's gains (Meta-SGD, 3.5 cm better than non-meta tuning on paired tasks); gradient adaptation at meta-trained step sizes degrades learned navigation planners, and the classical planner is the most reliable on the full stack (73% success over 96 unseen-room flights); every method fails out of distribution.
+
+Checked on real flights: on 15 published flights of a 45 g Crazyflie ([Busetto et al.](https://arxiv.org/abs/2512.14450)), the simulator's lift and drag predict where the drone is half a second later to 11.4 cm if the turning rate is held fixed. With turning forces worked out from the motor speeds, the error is 75.4 cm. Two of three predictions written down first were wrong, and a learned correction didn't help. The controllers have not flown a real drone. Numbers in `results/realflight/`.

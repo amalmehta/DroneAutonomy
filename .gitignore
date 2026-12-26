@@ -15,3 +15,4 @@ paper/**/*.out
 
 # Build notes, kept local
 /drone_autonomy.md
+data/realflight/

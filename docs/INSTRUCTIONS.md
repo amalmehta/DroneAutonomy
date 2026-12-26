@@ -68,6 +68,17 @@ Scores every method (trained checkpoints from `runs/`) on fixed held-out and out
 
 This regenerates `docs/images/` from the recorded flights and, once `results/` exists, the adaptation figures, `results/summary.json` and the website's `data/results.json`.
 
+## Real flights
+
+Put the 12 `data/train/*.csv` and 3 `data/test/*.csv` files of the [nano-drone benchmark](https://github.com/idsia-robotics/nanodrone-sysid-benchmark) (29 MB, no license stated, so not copied here) in `data/realflight/train` and `data/realflight/test`. Then:
+
+```bash
+.venv/bin/python -m drone_autonomy.realflight --run     # the three predictions; refuses to run if the file changed after they were registered
+.venv/bin/python -m drone_autonomy.realflight_after     # why the unfitted simulator missed, found afterwards
+```
+
+The yaw torque sign follows the benchmark's code, which is the reverse of its paper and of the flights. It makes no difference to the error reported here.
+
 ## Paper
 
 ```bash
