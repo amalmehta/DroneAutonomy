@@ -100,3 +100,10 @@ scripts/export_web_assets.sh
 ## Website
 
 `.github/workflows/pages.yml` publishes `website/` to GitHub Pages on every push to `main` that touches it.
+
+## In MuJoCo
+
+```bash
+.venv/bin/pip install mujoco==3.9.0
+.venv/bin/python -m drone_autonomy.mujoco_check --run     # the three predictions; refuses to run if the file changed after they were registered
+```
